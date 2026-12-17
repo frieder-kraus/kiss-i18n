@@ -3,7 +3,6 @@
 .VSCodeCounter/
 node_modules/
 logs/
-package-lock.json
 *-audit.json
 
 # Optionale Betriebssystem-Dateien ignorieren (Linux/Mac Altlasten)
@@ -19,3 +18,4 @@ Thumbs.db
 .env
 .env.*
 !.env.example
+/examples
