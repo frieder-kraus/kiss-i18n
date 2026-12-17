@@ -45,6 +45,13 @@ export default [
 			],
 		},
 	},
+	// Browser-Skripte in examples dürfen globale Funktionen definieren, die direkt im HTML aufgerufen werden
+	{
+		files: ["examples/js/**/*.js"],
+		rules: {
+			"unused-imports/no-unused-vars": "off",
+		},
+	},
 	// Deaktiviert ESLint-Regeln, die mit Prettier kollidieren (immer als Letztes!)
 	eslintConfigPrettier,
 ];
