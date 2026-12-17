@@ -1,0 +1,80 @@
+{
+	"compilerOptions": {
+		"module": "nodenext",
+		"moduleResolution": "nodenext",
+		"target": "ES2022",
+		"checkJs": false,
+		"skipLibCheck": true,
+		"baseUrl": ".",
+		"allowJs": true,
+		"paths": {
+			"#core/*": [
+				"./core/*.mjs"
+			],
+			"#coreUtils/*": [
+				"./core/utils/*.mjs"
+			],
+			"#errors/*": [
+				"./errors/*.mjs"
+			],
+			"#utils/*": [
+				"./utils/*.mjs"
+			],
+			"#constants/*": [
+				"./constants/*.mjs"
+			],
+			"#cli/*": [
+				"./cli/*.mjs"
+			],
+			"#cliCommands/*": [
+				"./cli/commands/*.mjs"
+			],
+			"#cliUtils/*": [
+				"./cli/utils/*.mjs"
+			],
+			"#cliValidators/*": [
+				"./cli/utils/validators/*.mjs"
+			],
+			"#cliNormalizers/*": [
+				"./cli/utils/normalizers/*.mjs"
+			],
+			"#cliReporting/*": [
+				"./cli/utils/reporting/*.mjs"
+			],
+			"#translators/*": [
+				"./translators/*.mjs"
+			],
+			"#translatorUtils/*": [
+				"./translators/utils/*.mjs"
+			],
+			"#amazon/*": [
+				"./translators/amazon/*.mjs"
+			],
+			"#deepl/*": [
+				"./translators/deepl/*.mjs"
+			],
+			"#google/*": [
+				"./translators/google/*.mjs"
+			],
+			"#libreTranslate/*": [
+				"./translators/libreTranslate/*.mjs"
+			],
+			"#storage/*": [
+				"./storage/*.mjs"
+			],
+			"#middleware/*": [
+				"./middleware/*.mjs"
+			],
+			"#middlewareUtils/*": [
+				"./middleware/utils/*.mjs"
+			]
+		}
+	},
+	"exclude": [
+		"node_modules"
+	],
+	"include": [
+		"**/*",
+		"#types"
+	]
+}

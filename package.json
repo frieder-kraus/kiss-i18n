@@ -1,0 +1,119 @@
+{
+	"name": "kiss-i18n",
+	"version": "1.0.0",
+	"files": [
+		"index.mjs",
+		"cli/",
+		"constants/",
+		"core/",
+		"errors/",
+		"middleware/",
+		"storage/",
+		"translators/",
+		"utils/"
+	],
+	"description": "Zero-config, lightweight Node.js i18n runtime & Express SSR middleware with JSON/SQLite storage, lazy caching, and an auto-translate CLI (DeepL, Google, AWS, LibreTranslate). Just KISS.",
+	"main": "index.mjs",
+	"type": "module",
+	"engines": {
+		"node": ">=20.5.0"
+	},
+	"exports": {
+		".": "./index.mjs",
+		"./cli": "./cli/index.mjs",
+		"./middleware": "./middleware/i18nMiddleware.mjs"
+	},
+	"bin": {
+		"kiss-i18n": "./cli/index.mjs"
+	},
+	"scripts": {
+		"test": "node --test \"test/**/*.test.{js,mjs}\"",
+		"test:watch": "node --test --watch \"test/**/*.test.{js,mjs}\"",
+		"test:coverage": "node --test --experimental-test-coverage --test-coverage-exclude=\"test/**\" \"test/**/*.test.{js,mjs}\"",
+		"format": "eslint . --fix && prettier . --write"
+	},
+	"keywords": [
+		"i18n",
+		"l10n",
+		"internationalization",
+		"localization",
+		"translation",
+		"zero-config",
+		"nodejs",
+		"express",
+		"express-middleware",
+		"connect",
+		"middleware",
+		"ssr",
+		"sqlite",
+		"node-sqlite",
+		"json",
+		"lazy-loading",
+		"caching",
+		"multi-tenant",
+		"multi-instance",
+		"cli",
+		"translation-cli",
+		"deepl",
+		"aws-translate",
+		"google-translate",
+		"libretranslate",
+		"lightweight",
+		"kiss"
+	],
+	"author": {
+		"name": "Frieder Kraus",
+		"email": "npm@frieder-kraus.dev"
+	},
+	"repository": {
+		"type": "git",
+		"url": "git+https://github.com/frieder-kraus/kiss-i18n"
+	},
+	"bugs": {
+		"url": "https://github.com"
+	},
+	"license": "MIT",
+	"imports": {
+		"#core/*": "./core/*",
+		"#coreUtils/*": "./core/utils/*",
+		"#errors/*": "./errors/*",
+		"#utils/*": "./utils/*",
+		"#constants/*": "./constants/*",
+		"#cli/*": "./cli/*",
+		"#cliCommands/*": "./cli/commands/*",
+		"#cliUtils/*": "./cli/utils/*",
+		"#cliValidators/*": "./cli/utils/validators/*",
+		"#cliNormalizers/*": "./cli/utils/normalizers/*",
+		"#cliReporting/*": "./cli/utils/reporting/*",
+		"#translators/*": "./translators/*",
+		"#translatorUtils/*": "./translators/utils/*",
+		"#amazon/*": "./translators/amazon/*",
+		"#deepl/*": "./translators/deepl/*",
+		"#google/*": "./translators/google/*",
+		"#libreTranslate/*": "./translators/libreTranslate/*",
+		"#storage/*": "./storage/*",
+		"#middleware/*": "./middleware/*",
+		"#middlewareUtils/*": "./middleware/utils/*"
+	},
+	"dependencies": {
+		"@aws-sdk/client-translate": "^3.1160.0",
+		"@google-cloud/translate": "^10.3.0",
+		"deepl-node": "^1.28.1"
+	},
+	"overrides": {
+		"adm-zip": "^0.6.0"
+	},
+	"devDependencies": {
+		"@eslint/js": "^10.0.1",
+		"cookie-parser": "^1.4.7",
+		"eslint": "^10.15.0",
+		"eslint-config-prettier": "^10.1.8",
+		"eslint-plugin-simple-import-sort": "^14.0.0",
+		"eslint-plugin-unused-imports": "^4.4.1",
+		"express": "^5.3.0",
+		"express-session": "^1.19.0",
+		"globals": "^17.13.0",
+		"knip": "^6.45.1",
+		"prettier": "^3.10.1"
+	}
+}

@@ -1,0 +1,21 @@
+# Abhängigkeiten und Tool-Ordner
+.vscode/
+.VSCodeCounter/
+node_modules/
+logs/
+package-lock.json
+*-audit.json
+
+# Optionale Betriebssystem-Dateien ignorieren (Linux/Mac Altlasten)
+.DS_Store
+Thumbs.db
+
+# Alle Datenbanken im Root/Test ignorieren...
+*.db
+*.db-wal
+*.db-shm
+
+# Test-App config
+.env
+.env.*
+!.env.example

@@ -1,0 +1,21 @@
+{
+  "about": {
+    "description": "This demo application is running on version {{module.version}}.",
+    "headline": "About {{module.name}}"
+  },
+  "alerts": {
+    "confirm_delete": "Are you sure you want to permanently delete the file “{{file.name}}” ({{file.size}})?"
+  },
+  "buttons": {
+    "delete": "Delete",
+    "save": "Save",
+    "save_tooltip": "Save changes permanently"
+  },
+  "home": {
+    "select_language": "Please select your preferred language:",
+    "welcome": "Welcome back, {{user.firstName}} ({{user.role}}) – you have {{count}} new messages!"
+  },
+  "links": {
+    "back": "Back"
+  }
+}

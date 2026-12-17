@@ -1,0 +1,5 @@
+{
+	"home": {
+		"welcome": "Willkommen im Kunden-Portal, {{user.firstName}}!"
+	}
+}

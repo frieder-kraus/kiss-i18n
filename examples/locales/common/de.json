@@ -1,0 +1,21 @@
+{
+	"home": {
+		"welcome": "Willkommen zurück, {{user.firstName}} ({{user.role}}) – du hast {{count}} neue Nachrichten!",
+		"select_language": "Bitte wähle deine bevorzugte Sprache aus:"
+	},
+	"links": {
+		"back": "Zurück"
+	},
+	"buttons": {
+		"save": "Speichern",
+		"save_tooltip": "Änderungen dauerhaft speichern",
+		"delete": "Löschen"
+	},
+	"alerts": {
+		"confirm_delete": "Möchtest du die Datei „{{file.name}}“ ({{file.size}}) wirklich unwiderruflich löschen?"
+	},
+	"about": {
+		"headline": "Über {{module.name}}",
+		"description": "Diese Demo-Anwendung läuft mit Version {{module.version}}."
+	}
+}

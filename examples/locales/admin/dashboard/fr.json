@@ -1,0 +1,5 @@
+{
+  "home": {
+    "welcome": "Panneau de contrôle administrateur – connecté en tant que {{user.firstName}}"
+  }
+}

@@ -1,0 +1,5 @@
+{
+	"home": {
+		"welcome": "Admin-Leitstand – angemeldet als {{user.firstName}}"
+	}
+}

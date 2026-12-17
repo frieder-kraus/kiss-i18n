@@ -1,0 +1,17 @@
+{
+	"alerts": {
+		"confirm_delete": "Souhaitez-vous vraiment supprimer définitivement le fichier « {{file.name}} » ({{file.size}}) ?"
+	},
+	"buttons": {
+		"delete": "Supprimer",
+		"save": "Enregistrer",
+		"save_tooltip": "Enregistrer les modifications de manière définitive"
+	},
+	"home": {
+		"select_language": "Veuillez sélectionner votre langue préférée :",
+		"welcome": "Bon retour, {{user.firstName}} ({{user.role}}) – tu as {{count}} nouveaux messages !"
+	},
+	"links": {
+		"back": "Retour"
+	}
+}

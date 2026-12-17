@@ -1,0 +1,458 @@
+[
+  {
+    "code": "af",
+    "name": "Afrikaans",
+    "supportSource": true,
+    "supportTarget": true
+  },
+  {
+    "code": "sq",
+    "name": "Albanisch",
+    "supportSource": true,
+    "supportTarget": true
+  },
+  {
+    "code": "am",
+    "name": "Amharisch",
+    "supportSource": true,
+    "supportTarget": true
+  },
+  {
+    "code": "ar",
+    "name": "Arabisch",
+    "supportSource": true,
+    "supportTarget": true
+  },
+  {
+    "code": "hy",
+    "name": "Armenisch",
+    "supportSource": true,
+    "supportTarget": true
+  },
+  {
+    "code": "az",
+    "name": "Aserbaidschanisch",
+    "supportSource": true,
+    "supportTarget": true
+  },
+  {
+    "code": "auto",
+    "name": "Autom",
+    "supportSource": true,
+    "supportTarget": true
+  },
+  {
+    "code": "bn",
+    "name": "Bengalisch",
+    "supportSource": true,
+    "supportTarget": true
+  },
+  {
+    "code": "bs",
+    "name": "Bosnisch",
+    "supportSource": true,
+    "supportTarget": true
+  },
+  {
+    "code": "bg",
+    "name": "Bulgarisch",
+    "supportSource": true,
+    "supportTarget": true
+  },
+  {
+    "code": "zh",
+    "name": "Chinesisch",
+    "supportSource": true,
+    "supportTarget": true
+  },
+  {
+    "code": "da",
+    "name": "Dänisch",
+    "supportSource": true,
+    "supportTarget": true
+  },
+  {
+    "code": "fa-AF",
+    "name": "Dari",
+    "supportSource": true,
+    "supportTarget": true
+  },
+  {
+    "code": "de",
+    "name": "Deutsch",
+    "supportSource": true,
+    "supportTarget": true
+  },
+  {
+    "code": "en",
+    "name": "Englisch",
+    "supportSource": true,
+    "supportTarget": true
+  },
+  {
+    "code": "et",
+    "name": "Estnisch",
+    "supportSource": true,
+    "supportTarget": true
+  },
+  {
+    "code": "fi",
+    "name": "Finnisch",
+    "supportSource": true,
+    "supportTarget": true
+  },
+  {
+    "code": "fr",
+    "name": "Französisch",
+    "supportSource": true,
+    "supportTarget": true
+  },
+  {
+    "code": "ka",
+    "name": "Georgisch",
+    "supportSource": true,
+    "supportTarget": true
+  },
+  {
+    "code": "el",
+    "name": "Griechisch",
+    "supportSource": true,
+    "supportTarget": true
+  },
+  {
+    "code": "gu",
+    "name": "Gujarati",
+    "supportSource": true,
+    "supportTarget": true
+  },
+  {
+    "code": "ht",
+    "name": "Haitianisches Kreolisch",
+    "supportSource": true,
+    "supportTarget": true
+  },
+  {
+    "code": "ha",
+    "name": "Hausa",
+    "supportSource": true,
+    "supportTarget": true
+  },
+  {
+    "code": "he",
+    "name": "Hebräisch",
+    "supportSource": true,
+    "supportTarget": true
+  },
+  {
+    "code": "hi",
+    "name": "Hindi",
+    "supportSource": true,
+    "supportTarget": true
+  },
+  {
+    "code": "id",
+    "name": "Indonesisch",
+    "supportSource": true,
+    "supportTarget": true
+  },
+  {
+    "code": "ga",
+    "name": "Irisch",
+    "supportSource": true,
+    "supportTarget": true
+  },
+  {
+    "code": "is",
+    "name": "Isländisch",
+    "supportSource": true,
+    "supportTarget": true
+  },
+  {
+    "code": "it",
+    "name": "Italienisch",
+    "supportSource": true,
+    "supportTarget": true
+  },
+  {
+    "code": "ja",
+    "name": "Japanisch",
+    "supportSource": true,
+    "supportTarget": true
+  },
+  {
+    "code": "fr-CA",
+    "name": "Kanadisches Französisch",
+    "supportSource": true,
+    "supportTarget": true
+  },
+  {
+    "code": "kn",
+    "name": "Kanaresisch",
+    "supportSource": true,
+    "supportTarget": true
+  },
+  {
+    "code": "kk",
+    "name": "Kasachstanisch",
+    "supportSource": true,
+    "supportTarget": true
+  },
+  {
+    "code": "ca",
+    "name": "Katalanisch",
+    "supportSource": true,
+    "supportTarget": true
+  },
+  {
+    "code": "ko",
+    "name": "Koreanisch",
+    "supportSource": true,
+    "supportTarget": true
+  },
+  {
+    "code": "hr",
+    "name": "Kroatisch",
+    "supportSource": true,
+    "supportTarget": true
+  },
+  {
+    "code": "lv",
+    "name": "Lettisch",
+    "supportSource": true,
+    "supportTarget": true
+  },
+  {
+    "code": "lt",
+    "name": "Litauisch",
+    "supportSource": true,
+    "supportTarget": true
+  },
+  {
+    "code": "ml",
+    "name": "Malayalam",
+    "supportSource": true,
+    "supportTarget": true
+  },
+  {
+    "code": "ms",
+    "name": "Malaysisch",
+    "supportSource": true,
+    "supportTarget": true
+  },
+  {
+    "code": "mt",
+    "name": "Maltesisch",
+    "supportSource": true,
+    "supportTarget": true
+  },
+  {
+    "code": "mr",
+    "name": "Marathi",
+    "supportSource": true,
+    "supportTarget": true
+  },
+  {
+    "code": "mk",
+    "name": "Mazedonisch",
+    "supportSource": true,
+    "supportTarget": true
+  },
+  {
+    "code": "es-MX",
+    "name": "Mexikanisches Spanisch",
+    "supportSource": true,
+    "supportTarget": true
+  },
+  {
+    "code": "mn",
+    "name": "Mongolisch",
+    "supportSource": true,
+    "supportTarget": true
+  },
+  {
+    "code": "nl",
+    "name": "Niederländisch",
+    "supportSource": true,
+    "supportTarget": true
+  },
+  {
+    "code": "no",
+    "name": "Norwegisch",
+    "supportSource": true,
+    "supportTarget": true
+  },
+  {
+    "code": "pa",
+    "name": "Panjabi",
+    "supportSource": true,
+    "supportTarget": true
+  },
+  {
+    "code": "ps",
+    "name": "Paschtunisch",
+    "supportSource": true,
+    "supportTarget": true
+  },
+  {
+    "code": "fa",
+    "name": "Persisch",
+    "supportSource": true,
+    "supportTarget": true
+  },
+  {
+    "code": "pl",
+    "name": "Polnisch",
+    "supportSource": true,
+    "supportTarget": true
+  },
+  {
+    "code": "pt-PT",
+    "name": "Portugal Portugiesisch",
+    "supportSource": true,
+    "supportTarget": true
+  },
+  {
+    "code": "pt",
+    "name": "Portugiesisch",
+    "supportSource": true,
+    "supportTarget": true
+  },
+  {
+    "code": "ro",
+    "name": "Rumänisch",
+    "supportSource": true,
+    "supportTarget": true
+  },
+  {
+    "code": "ru",
+    "name": "Russisch",
+    "supportSource": true,
+    "supportTarget": true
+  },
+  {
+    "code": "sv",
+    "name": "Schwedisch",
+    "supportSource": true,
+    "supportTarget": true
+  },
+  {
+    "code": "sr",
+    "name": "Serbisch",
+    "supportSource": true,
+    "supportTarget": true
+  },
+  {
+    "code": "si",
+    "name": "Singhalesisch",
+    "supportSource": true,
+    "supportTarget": true
+  },
+  {
+    "code": "sk",
+    "name": "Slowakisch",
+    "supportSource": true,
+    "supportTarget": true
+  },
+  {
+    "code": "sl",
+    "name": "Slowenisch",
+    "supportSource": true,
+    "supportTarget": true
+  },
+  {
+    "code": "so",
+    "name": "Somali",
+    "supportSource": true,
+    "supportTarget": true
+  },
+  {
+    "code": "es",
+    "name": "Spanisch",
+    "supportSource": true,
+    "supportTarget": true
+  },
+  {
+    "code": "sw",
+    "name": "Suaheli",
+    "supportSource": true,
+    "supportTarget": true
+  },
+  {
+    "code": "tl",
+    "name": "Tagalog",
+    "supportSource": true,
+    "supportTarget": true
+  },
+  {
+    "code": "ta",
+    "name": "Tamil",
+    "supportSource": true,
+    "supportTarget": true
+  },
+  {
+    "code": "te",
+    "name": "Telugu",
+    "supportSource": true,
+    "supportTarget": true
+  },
+  {
+    "code": "th",
+    "name": "Thailändisch",
+    "supportSource": true,
+    "supportTarget": true
+  },
+  {
+    "code": "zh-TW",
+    "name": "Traditionelles Chinesisch",
+    "supportSource": true,
+    "supportTarget": true
+  },
+  {
+    "code": "cs",
+    "name": "Tschechisch",
+    "supportSource": true,
+    "supportTarget": true
+  },
+  {
+    "code": "tr",
+    "name": "Türkisch",
+    "supportSource": true,
+    "supportTarget": true
+  },
+  {
+    "code": "uk",
+    "name": "Ukrainisch",
+    "supportSource": true,
+    "supportTarget": true
+  },
+  {
+    "code": "hu",
+    "name": "Ungarisch",
+    "supportSource": true,
+    "supportTarget": true
+  },
+  {
+    "code": "ur",
+    "name": "Urdu",
+    "supportSource": true,
+    "supportTarget": true
+  },
+  {
+    "code": "uz",
+    "name": "Usbekisch",
+    "supportSource": true,
+    "supportTarget": true
+  },
+  {
+    "code": "vi",
+    "name": "Vietnamesisch",
+    "supportSource": true,
+    "supportTarget": true
+  },
+  {
+    "code": "cy",
+    "name": "Walisisch",
+    "supportSource": true,
+    "supportTarget": true
+  }
+]

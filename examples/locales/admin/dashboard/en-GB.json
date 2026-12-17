@@ -1,0 +1,5 @@
+{
+  "home": {
+    "welcome": "Admin Control Centre – logged in as {{user.firstName}}"
+  }
+}
