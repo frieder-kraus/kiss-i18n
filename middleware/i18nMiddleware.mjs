@@ -186,7 +186,7 @@ function applyLocale(
 		}
 		if (typeof res.cookie === "function" && cookieName) {
 			res.cookie(cookieName, resolvedLocale, {
-				DEFAULT_COOKIE_OPTIONS,
+				...DEFAULT_COOKIE_OPTIONS,
 				...cookieOptions,
 			});
 		}
